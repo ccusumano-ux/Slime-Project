@@ -2251,6 +2251,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Living Cursor
       objectReference: {fileID: 0}
+    - target: {fileID: 7396479450273527212, guid: e40c3656138658c4cb23c0260e1d35cd, type: 3}
+      propertyPath: stretchStart
+      value: 550
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
