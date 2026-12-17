@@ -18,9 +18,10 @@ public class GoogleSheetsAPI : MonoBehaviour
     public string LastSubmissionError { get; private set; }
     public bool RunReady => !string.IsNullOrEmpty(runId);
     private string runId;
+    private Coroutine opening;
 
     public void GetLeaderboard() => StartCoroutine(FetchLeaderboard());
-    public void BeginRun() => StartCoroutine(OpenRun());
+    public void BeginRun() => opening = StartCoroutine(OpenRun());
     public void PostScore(string playerName, int score, float durationSeconds) =>
         StartCoroutine(SubmitRun(playerName, score, durationSeconds));
 
@@ -56,6 +57,7 @@ public class GoogleSheetsAPI : MonoBehaviour
     {
         LastSubmissionError = null;
         LastSubmissionStatus = null;
+        if (opening != null) yield return opening;
         if (!RunReady)
         {
             LastSubmissionError = "A score token is unavailable for this run.";

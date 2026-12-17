@@ -22,41 +22,39 @@ public class HighScoreManager : MonoBehaviour
     public GoogleSheetsAPI googleSheetAPI;
 
     private GoogleSheetsAPI.ScoreData[] onlineScores;
-    private int pendingScore;
-    private float runDuration;
-    private bool maySubmit;
-    private bool submitting;
     private string panelMessage;
+    private GoogleSheetsAPI run;
+    private bool finished;
 
-    public void BeginRun() => googleSheetAPI?.BeginRun();
+    public void BeginRun()
+    {
+        if (googleSheetAPI == null || PlayerProfile.Guest || string.IsNullOrWhiteSpace(googleSheetAPI.siteUrl)) return;
+        // Keep this run's token separate from the next run during an immediate retry.
+        run = new GameObject("Score submission").AddComponent<GoogleSheetsAPI>();
+        run.siteUrl = googleSheetAPI.siteUrl;
+        run.gameSlug = googleSheetAPI.gameSlug;
+        run.requestTimeout = googleSheetAPI.requestTimeout;
+        run.BeginRun();
+    }
 
     private void Start()
     {
         if (googleSheetAPI != null)
         {
             googleSheetAPI.onGetLeaderboard += OnLeaderboardReceived;
-            googleSheetAPI.onPostResult += OnScoreSubmitted;
             if (MainMenuLeaderboard.cachedLeaderboard?.Count > 0)
                 onlineScores = MainMenuLeaderboard.cachedLeaderboard.OrderByDescending(score => score.score).Take(5).ToArray();
             googleSheetAPI.GetLeaderboard();
         }
 
-        if (nameInputField != null)
-            nameInputField.onSubmit.AddListener(ConfirmNameOnEnter);
+        nameEntryPanel.SetActive(false);
     }
 
     private void OnDestroy()
     {
-        if (googleSheetAPI != null)
-        {
-            googleSheetAPI.onGetLeaderboard -= OnLeaderboardReceived;
-            googleSheetAPI.onPostResult -= OnScoreSubmitted;
-        }
-        if (nameInputField != null)
-            nameInputField.onSubmit.RemoveListener(ConfirmNameOnEnter);
+        if (googleSheetAPI != null) googleSheetAPI.onGetLeaderboard -= OnLeaderboardReceived;
+        if (run != null) run.onPostResult -= OnScoreSubmitted;
     }
-
-    private void ConfirmNameOnEnter(string _) => ConfirmName();
 
     private void OnLeaderboardReceived(string json)
     {
@@ -77,40 +75,35 @@ public class HighScoreManager : MonoBehaviour
 
     public void ShowPanel(int finalScore, float durationSeconds)
     {
+        if (finished) return;
+        finished = true;
+        PlayerProfile.Record(finalScore);
         OpenPanel("YOU DIED");
-        pendingScore = finalScore;
-        runDuration = durationSeconds;
-        maySubmit = finalScore > 0 && googleSheetAPI != null && googleSheetAPI.RunReady;
-        nameEntryPanel.SetActive(maySubmit);
-        DisplayScores(maySubmit ? "Enter your name to submit your run." : "Run score: " + finalScore);
-    }
-
-    public void ConfirmName()
-    {
-        if (!maySubmit || submitting)
-            return;
-        string playerName = nameInputField.text.Trim();
-        if (playerName.Length == 0)
+        nameEntryPanel.SetActive(false);
+        if (finalScore <= 0 || run == null)
         {
-            DisplayScores("Enter a player name.");
+            DisplayScores("Run score: " + finalScore);
             return;
         }
-        submitting = true;
         DisplayScores("Submitting your run…");
-        googleSheetAPI.PostScore(playerName, pendingScore, runDuration);
+        DontDestroyOnLoad(run.gameObject);
+        run.onPostResult += OnScoreSubmitted;
+        var request = run;
+        request.onPostResult += _ => Destroy(request.gameObject);
+        request.PostScore(PlayerProfile.Name, finalScore, durationSeconds);
     }
+
+    // Retained for the legacy, hidden name panel's serialized button.
+    public void ConfirmName() { }
 
     private void OnScoreSubmitted(bool success)
     {
-        submitting = false;
         if (!success)
         {
-            DisplayScores(googleSheetAPI.LastSubmissionError ?? "Could not submit your score.");
+            DisplayScores("Saved locally. " + (run.LastSubmissionError ?? "Could not submit your score."));
             return;
         }
-        maySubmit = false;
-        nameEntryPanel.SetActive(false);
-        string status = googleSheetAPI.LastSubmissionStatus;
+        string status = run.LastSubmissionStatus;
         DisplayScores(status == "pending" ? "Run submitted for review." :
             status == "hidden" ? "This run is hidden." : "Run submitted.");
         googleSheetAPI.GetLeaderboard();
@@ -128,24 +121,14 @@ public class HighScoreManager : MonoBehaviour
     }
 
     private void DisplayScores(string message)
-{
-    panelMessage = message;
-    textPoints.text = message;
-
-    // Hide the leaderboard during name registration
-    // and score submission.
-    if (maySubmit || submitting)
-        return;
-
-    if (onlineScores == null)
-        return;
-
-    for (int i = 0; i < onlineScores.Length; i++)
     {
-        textPoints.text +=
-            $"\n{i + 1}. {onlineScores[i].name} - {onlineScores[i].score}";
+        panelMessage = message;
+        textPoints.richText = false;
+        textPoints.text = message;
+        if (onlineScores == null) return;
+        for (int i = 0; i < onlineScores.Length; i++)
+            textPoints.text += $"\n{i + 1}. {onlineScores[i].name} - {onlineScores[i].score}";
     }
-}
 
     public void RetryGame()
     {
@@ -162,7 +145,7 @@ public class HighScoreManager : MonoBehaviour
     public void ForceDebugScore(int score)
     {
         OpenPanel("DEBUG RUN");
-        maySubmit = false;
+        finished = true;
         nameEntryPanel.SetActive(false);
         DisplayScores("Debug score: " + score);
     }

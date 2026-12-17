@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 216ef82b60ba657439d6caaf52a4ae10
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -678756866663534411
+    second: LivingCursor_0
+  - first:
+      213: -8588644195963052022
+    second: LivingCursor_1
+  - first:
+      213: -6152121136375502125
+    second: LivingCursor_2
+  - first:
+      213: 2661716115894908276
+    second: LivingCursor_3
+  - first:
+      213: -1281059551712075157
+    second: LivingCursor_4
+  - first:
+      213: 8029202332915512450
+    second: LivingCursor_5
+  - first:
+      213: -4674318317685844834
+    second: LivingCursor_6
+  - first:
+      213: -6774294379586809262
+    second: LivingCursor_7
+  - first:
+      213: 2120001809088800055
+    second: LivingCursor_8
+  - first:
+      213: 8998203806151126986
+    second: LivingCursor_9
+  - first:
+      213: -447159199625826882
+    second: LivingCursor_10
+  - first:
+      213: -3215807543513858184
+    second: LivingCursor_11
+  - first:
+      213: 7203825275390134032
+    second: LivingCursor_12
+  - first:
+      213: 6088214028651904876
+    second: LivingCursor_13
+  - first:
+      213: 6117006687349900659
+    second: LivingCursor_14
+  - first:
+      213: -4619527799619236784
+    second: LivingCursor_15
+  - first:
+      213: 7728688251050304155
+    second: LivingCursor_16
+  - first:
+      213: 7029164580355854127
+    second: LivingCursor_17
+  - first:
+      213: 2432854005207973998
+    second: LivingCursor_18
+  - first:
+      213: 7588410625440473401
+    second: LivingCursor_19
+  - first:
+      213: -8813397459131183990
+    second: LivingCursor_20
+  - first:
+      213: 1974395802861373652
+    second: LivingCursor_21
+  - first:
+      213: -2334437841613386836
+    second: LivingCursor_22
+  - first:
+      213: 4492819345341241128
+    second: LivingCursor_23
+  - first:
+      213: -6244940171414923425
+    second: LivingCursor_24
+  - first:
+      213: -3457899275904113364
+    second: LivingCursor_25
+  - first:
+      213: -479506664367675030
+    second: LivingCursor_26
+  - first:
+      213: 6412114910597177018
+    second: LivingCursor_27
+  - first:
+      213: -4067972790260684110
+    second: LivingCursor_28
+  - first:
+      213: -516102432041040178
+    second: LivingCursor_29
+  - first:
+      213: 8494306911203212198
+    second: LivingCursor_30
+  - first:
+      213: -7880249158557932753
+    second: LivingCursor_31
+  - first:
+      213: 5438116884338603269
+    second: LivingCursor_32
+  - first:
+      213: 7238616784572266848
+    second: LivingCursor_33
+  - first:
+      213: 3914369070958326983
+    second: LivingCursor_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LivingCursor_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 681
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0b9a9d9329496f0800000000000000
+      internalID: -678756866663534411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_1
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 689
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00e66dbb910fc880800000000000000
+      internalID: -8588644195963052022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_2
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 731
+        height: 700
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da6a2bfb664f9aa0800000000000000
+      internalID: -6152121136375502125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_3
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 674
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47539dc74b050f420800000000000000
+      internalID: 2661716115894908276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_4
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 667
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62a4140023c83ee0800000000000000
+      internalID: -1281059551712075157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_5
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 0
+        width: 731
+        height: 702
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284ba233bf47d6f60800000000000000
+      internalID: 8029202332915512450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_6
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 678
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94db33714c712fb0800000000000000
+      internalID: -4674318317685844834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_7
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 651
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2529dcc472fdcf1a0800000000000000
+      internalID: -6774294379586809262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_8
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 658
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7356ce1c962cb6d10800000000000000
+      internalID: 2120001809088800055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_9
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 643
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfa43aefaa00ec70800000000000000
+      internalID: 8998203806151126986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_10
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 665
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd214cb31f5bc9f0800000000000000
+      internalID: -447159199625826882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_11
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 659
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fb5d6c3182f53d0800000000000000
+      internalID: -3215807543513858184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_12
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 649
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0170c93abe029f360800000000000000
+      internalID: 7203825275390134032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_13
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 586
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6fb85ef66ead7450800000000000000
+      internalID: 6088214028651904876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_14
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 505
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3750e204c29f3e450800000000000000
+      internalID: 6117006687349900659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_15
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 384
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c47a901f324efb0800000000000000
+      internalID: -4619527799619236784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_16
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 375
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92a6971401d14b60800000000000000
+      internalID: 7728688251050304155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_17
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 371
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f4ed791fb9c8160800000000000000
+      internalID: 7029164580355854127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_18
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 357
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60cec2f3db33c120800000000000000
+      internalID: 2432854005207973998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_19
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 353
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931ed2b32437f4960800000000000000
+      internalID: 7588410625440473401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_20
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 321
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cc720d4b580b580800000000000000
+      internalID: -8813397459131183990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_21
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 289
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8039b9586766b10800000000000000
+      internalID: 1974395802861373652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_22
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 279
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab8764c6296a9fd0800000000000000
+      internalID: -2334437841613386836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_23
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 224
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827511ff363b95e30800000000000000
+      internalID: 4492819345341241128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_24
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 128
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f571f3f40048559a0800000000000000
+      internalID: -6244940171414923425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_25
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 112
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25a7a6ede21300d0800000000000000
+      internalID: -3457899275904113364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_26
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 82
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69aee2ba337859f0800000000000000
+      internalID: -479506664367675030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_27
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 79
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe5121d9886cf850800000000000000
+      internalID: 6412114910597177018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_28
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 80
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2baae80ec48ab87c0800000000000000
+      internalID: -4067972790260684110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_29
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 79
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec68a7e829f66d8f0800000000000000
+      internalID: -516102432041040178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_30
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 63
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abb9678127d1e570800000000000000
+      internalID: 8494306911203212198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_31
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 62
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f236592442bb3a290800000000000000
+      internalID: -7880249158557932753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5057e027e72187b40800000000000000
+      internalID: 5438116884338603269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_33
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 35
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0693c9d1d9bb47460800000000000000
+      internalID: 7238616784572266848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LivingCursor_34
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 49
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c43f3a4ee1a25630800000000000000
+      internalID: 3914369070958326983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LivingCursor_0: -678756866663534411
+      LivingCursor_1: -8588644195963052022
+      LivingCursor_10: -447159199625826882
+      LivingCursor_11: -3215807543513858184
+      LivingCursor_12: 7203825275390134032
+      LivingCursor_13: 6088214028651904876
+      LivingCursor_14: 6117006687349900659
+      LivingCursor_15: -4619527799619236784
+      LivingCursor_16: 7728688251050304155
+      LivingCursor_17: 7029164580355854127
+      LivingCursor_18: 2432854005207973998
+      LivingCursor_19: 7588410625440473401
+      LivingCursor_2: -6152121136375502125
+      LivingCursor_20: -8813397459131183990
+      LivingCursor_21: 1974395802861373652
+      LivingCursor_22: -2334437841613386836
+      LivingCursor_23: 4492819345341241128
+      LivingCursor_24: -6244940171414923425
+      LivingCursor_25: -3457899275904113364
+      LivingCursor_26: -479506664367675030
+      LivingCursor_27: 6412114910597177018
+      LivingCursor_28: -4067972790260684110
+      LivingCursor_29: -516102432041040178
+      LivingCursor_3: 2661716115894908276
+      LivingCursor_30: 8494306911203212198
+      LivingCursor_31: -7880249158557932753
+      LivingCursor_32: 5438116884338603269
+      LivingCursor_33: 7238616784572266848
+      LivingCursor_34: 3914369070958326983
+      LivingCursor_4: -1281059551712075157
+      LivingCursor_5: 8029202332915512450
+      LivingCursor_6: -4674318317685844834
+      LivingCursor_7: -6774294379586809262
+      LivingCursor_8: 2120001809088800055
+      LivingCursor_9: 8998203806151126986
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
