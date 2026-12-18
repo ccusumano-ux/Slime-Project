@@ -1,6 +1,6 @@
 # Slime Dodge | GPT scene
 
-Open **Assets/ChatGPT/GPT scene.unity** in Unity 6000.2.3f1 with URP 17.2 and the 2D Sprite package. Set Active Input Handling to Both or Input Manager (Old). Play in 16:9. Use A/D or arrows to run, Space to jump, Shift or X to plunge and P to pause. Enable Start In Arena on GameManager before Play to bypass the name screen.
+Open **Assets/Experiments/GPT scene.unity** in Unity 6000.2.3f1 with URP 17.2 and the 2D Sprite package. Set Active Input Handling to Both or Input Manager (Old). Play in 16:9. Use A/D or arrows to run, Space to jump, Shift or X to plunge and P to pause. Enable Start In Arena on GameManager before Play to bypass the name screen.
 
 ## Scene ownership
 
@@ -31,7 +31,7 @@ Move the five children of Environment / Platforms / Spawn Points before Play. Ea
 
 ## Sharing and design choices
 
-Share the complete Assets/ChatGPT folder and its metadata through version control, or import the Unity package into a compatible project. The local Web~ workspace is excluded. The scene is independent of the shipping build list. Back up hand edits before regenerating art.
+Share the complete Assets/Experiments folder and its metadata through version control, or import the Unity package into a compatible project. The local Web~ workspace is excluded. The scene is independent of the shipping build list. Back up hand edits before regenerating art.
 
 - [Unity project organization](https://unity.com/how-to/organizing-your-project) informed the separation of Scripts, Prefabs, Animations and Art. Keep each asset with its .meta to preserve scene references.
 - [Unity Prefabs](https://docs.unity3d.com/6000.0/Documentation/Manual/Prefabs.html) keep each moving object's art, controller and renderer together. A single scene manager references each reusable prefab.
